@@ -2744,13 +2744,13 @@ function hwSchalterReceivedConfiguration(sender, receiver, message, dataLength) 
     var byteOptions = message[pos++];
     var options = '';
     if (isBitSet(byteOptions, 0)) {
-        options = addToStringList('invert', events);
+        options = addToStringList('invert', options);
     }
     if (isBitSet(byteOptions, 1)) {
-        options = addToStringList('driveOnState', events);
+        options = addToStringList('driveOnState', options);
     }
     if (isBitSet(byteOptions, 2)) {
-        options = addToStringList('driveOffState', events);
+        options = addToStringList('driveOffState', options);
     }
     //if (isBitSet(byteEvents, 3)) options = addToStringList("reserved3", events);
     //if (isBitSet(byteEvents, 4)) options = addToStringList("reserved4", events);
@@ -3894,7 +3894,7 @@ function hwEthernetSetConfiguration(newValue, receiverObjectId, recovery = '0') 
         warn('configuration missing -> recovery');
         hwEthernetGetConfiguration(receiverObjectId);
         setTimeout(function () {
-            hwEthernetSetConfiguration(configKey, newValue, receiverObjectId, '1');
+            hwEthernetSetConfiguration(newValue, receiverObjectId, '1');
         }, 1000);
         return;
     }
@@ -5501,11 +5501,6 @@ function updateDownloadedFirmwareB(receiverObjectId, filename) {
     var objectIdBooter = getObjectId(deviceId, CLASS_ID_CONTROLLER, 2);
 
     error(`${receiverObjectId} -> ${filename}`);
-}
-
-function sleep(time) {
-    var stop = new Date().getTime();
-    while (new Date().getTime() < stop + time) {}
 }
 
 function hwControllerGetModuleId(receiverObjectId) {

@@ -18,6 +18,10 @@ The HausBus.de adapter is ready to use without further configurations. It is aut
 <br>
 
 ## Changelog
+### **WORK IN PROGRESS**
+* fixed crash when reading relay configuration with options (invert, driveOnState, driveOffState)
+* fixed recovery of ethernet configuration
+
 ### 1.7.2 (2026-11-28)
 * fixed bug in ioBroker config that caused error message "jsonConfig.json: Not exists"
 * fixed jsonConfig style properties and updated translations
