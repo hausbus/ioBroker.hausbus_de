@@ -18,11 +18,15 @@ The HausBus.de adapter is ready to use without further configurations. It is aut
 <br>
 
 ## Changelog
+
+### **WORK IN PROGRESS** 
+* fixed bug in ioBroker config that caused error message "jsonConfig.json: Not exists"
+
 ### 1.7.0 (2026-08-03)
-  * Support for wiegand RFID readers
+* Support for wiegand RFID readers
 
 ### 1.6.14 (2026-05-03) 
-  * fixed faulty detection of GIRA multi buttons
+* fixed faulty detection of GIRA multi buttons
 
 ### 1.6.12 (2026-03-28)  
 * support for new 4 channel relay module and 2 channel shutter module
