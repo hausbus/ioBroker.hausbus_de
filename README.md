@@ -33,6 +33,8 @@ The HausBus.de adapter is ready to use without further configurations. It is aut
 ### 1.5.2 (2025-12-23)
 * support for WLAN socket
 
+Older changes can be found in [CHANGELOG_OLD.md](CHANGELOG_OLD.md)
+
 ## License
 MIT License
 

@@ -1,5 +1,6 @@
 {
     "settings_label": "Налаштування",
     "config_free_text": "Цей адаптер не потребує налаштування!",
-    "info_documentation_text": "Документацію по всіх підтримуваних модулях та їх функціях можна знайти на "
+    "info_documentation_text": "Документацію по всіх підтримуваних модулях та їх функціях можна знайти на ",
+    "www.haus-bus.de/iobroker": "www.haus-bus.de/iobroker"
 }

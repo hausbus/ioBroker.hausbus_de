@@ -1,5 +1,6 @@
 {
     "settings_label": "Ajustes",
     "config_free_text": "¡Este adaptador no requiere configuración!",
-    "info_documentation_text": "La documentación de todos los módulos compatibles und sus funciones se puede encontrar en "
+    "info_documentation_text": "La documentación de todos los módulos compatibles und sus funciones se puede encontrar en ",
+    "www.haus-bus.de/iobroker": "www.haus-bus.de/iobroker"
 }

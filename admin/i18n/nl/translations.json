@@ -1,5 +1,6 @@
 {
     "settings_label": "Instellingen",
     "config_free_text": "Deze adapter is configuratievrij!",
-    "info_documentation_text": "Documentatie voor alle ondersteunde modules en hun functies is te finden op "
+    "info_documentation_text": "Documentatie voor alle ondersteunde modules en hun functies is te finden op ",
+    "www.haus-bus.de/iobroker": "www.haus-bus.de/iobroker"
 }

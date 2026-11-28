@@ -1,5 +1,6 @@
 {
     "settings_label": "Ustawienia",
-    "address_label": "Adres IP",
-    "port_label": "Port"
+    "config_free_text": "Ten adapter nie wymaga konfiguracji!",
+    "info_documentation_text": "Dokumentację wszystkich obsługiwanych modułów i ich funkcji można znaleźć na stronie ",
+    "www.haus-bus.de/iobroker": "www.haus-bus.de/iobroker"
 }
