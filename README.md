@@ -18,7 +18,7 @@ The HausBus.de adapter is ready to use without further configurations. It is aut
 <br>
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 1.7.3 (2026-11-28)
 * fixed crash when reading relay configuration with options (invert, driveOnState, driveOffState)
 * fixed recovery of ethernet configuration
 
@@ -36,9 +36,6 @@ The HausBus.de adapter is ready to use without further configurations. It is aut
 
 ### 1.6.12 (2026-03-28)  
 * support for new 4 channel relay module and 2 channel shutter module
-
-### 1.5.2 (2025-12-23)
-* support for WLAN socket
 
 Older changes can be found in [CHANGELOG_OLD.md](CHANGELOG_OLD.md)
 

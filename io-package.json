@@ -2,12 +2,25 @@
   "common": {
     "name": "hausbus_de",
     "tier": 2,
-    "version": "1.7.2",
+    "version": "1.7.3",
     "licenseInformation": {
       "license": "MIT",
       "type": "free"
     },
     "news": {
+      "1.7.3": {
+        "en": "fixed crash when reading relay configuration with options (invert, driveOnState, driveOffState)\nfixed recovery of ethernet configuration",
+        "de": "Absturz beim Lesen der Relaiskonfiguration mit Optionen behoben (Invert, DriveOnState, DriveOffState)\nFix Recovery der Ethernet-Konfiguration",
+        "ru": "исправлен сбой при чтении конфигурации реле с опциями (invert, DriveOnState, DriveOffState)\nфиксированное восстановление конфигурации Ethernet",
+        "pt": "falha fixa ao ler a configuração do relé com opções (invert, driveonState, driveoffState)\nrecuperação fixa da configuração Ethernet",
+        "nl": "crash opgelost bij het lezen van de relaisconfiguratie met opties (invert, DriveOnState, DriveOffState)\nherstel van de ethernetconfiguratie op vaste basis",
+        "fr": "correction d'un crash lors de la lecture des options du relais (invert, DriveOnState, DriveOffState)\nrestauration fixe de la configuration Ethernet",
+        "it": "risolto il crash durante la lettura del relè con opzioni (invert, driveOnState)\nripristino fisso della rete ethernet",
+        "es": "se corrigió un fallo al leer la configuración del relé con opciones (invert, DriveOnState, DriveOffState)\nrecuperación fija de la configuración de Ethernet",
+        "pl": "naprawiono awarię podczas odczytu konfiguracji przekaźnika z opcjami (invert, DriveOnState, DriveOffState)\nnaprawiono odzyskiwanie konfiguracji Ethernet",
+        "uk": "виправлена помилка при читанні конфігурації реле з параметрами (інвертувати, DriveOnState, DriveOffState)\nфіксоване відновлення конфігурації Ethernet",
+        "zh-cn": "修复了使用选项（反转、驱动开启状态、驱动关闭状态）读取中继配置时出现的崩溃问题\n修复了以太网配置的恢复"
+      },
       "1.7.2": {
         "en": "fixed bug in ioBroker config that caused error message \"jsonConfig.json: Not exists\"\nfixed jsonConfig style properties and updated translations\nupdated dependencies (@iobroker/adapter-core 3.4.3, @iobroker/testing 6.3.3)\nswitched npm publishing to trusted publishing",
         "de": "Bug in ioBroker config mit Fehlermeldung „JsonConfig.json: Not exists“ behoben\nJSONConfig-Stilmerkmale behoben und Übersetzungen aktualisiert\nneue Abhängigkeiten (@iobroker /adapter-core 3.4.3, @iobroker /testing 6.3.3)\nhat NPM auf Trusted Publishing umgestellt",
