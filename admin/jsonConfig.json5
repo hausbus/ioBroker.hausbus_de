@@ -14,7 +14,7 @@
                     "md": 2,
                     "lg": 2,
                     "xl": 2,
-                    "styles": {
+                    "style": {
                         "width": "100%",
                         "maxWidth": "100px"
                     }
@@ -27,7 +27,7 @@
                     "md": 8,
                     "lg": 8,
                     "xl": 8,
-                    "styles": {
+                    "style": {
                         "textAlign": "center",
                         "fontWeight": "bold",
                         "fontSize": "1.2rem",
@@ -42,7 +42,7 @@
                     "md": 2,
                     "lg": 2,
                     "xl": 2,
-                    "styles": {
+                    "style": {
                         "width": "100%",
                         "maxWidth": "80px",
                         "float": "right"
@@ -67,7 +67,7 @@
                     "md": 12,
                     "lg": 12,
                     "xl": 12,
-                    "styles": {
+                    "style": {
                         "marginTop": "20px"
                     }
                 }
