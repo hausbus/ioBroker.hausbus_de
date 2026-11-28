@@ -18,7 +18,7 @@ The HausBus.de adapter is ready to use without further configurations. It is aut
 <br>
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 1.7.2 (2026-11-28)
 * fixed bug in ioBroker config that caused error message "jsonConfig.json: Not exists"
 * fixed jsonConfig style properties and updated translations
 * updated dependencies (@iobroker/adapter-core 3.4.3, @iobroker/testing 6.3.3)

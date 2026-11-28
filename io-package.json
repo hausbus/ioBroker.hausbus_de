@@ -2,24 +2,24 @@
   "common": {
     "name": "hausbus_de",
     "tier": 2,
-    "version": "1.7.1",
+    "version": "1.7.2",
     "licenseInformation": {
       "license": "MIT",
       "type": "free"
     },
     "news": {
-      "1.7.1": {
-        "en": "fixed bug in ioBroker config that caused error message \"jsonConfig.json: Not exists\"",
-        "de": "Bug in ioBroker config mit Fehlermeldung „JsonConfig.json: Not exists“ behoben",
-        "ru": "исправлена ошибка в конфигурации IOBroker, которая вызывала сообщение об ошибке «JsonConfig.json: не существует»",
-        "pt": "bug corrigido no IOBroker que causava o erro “jsonConfig.json: Não existe”",
-        "nl": "bug opgelost in de IOBroker-configuratie die de foutmelding „JSONConfig.json: Niet bestaat” veroorzaakte",
-        "fr": "correction d'un bug dans la configuration d'IOBroker qui provoquait « JSONConfig.json : Not exists »",
-        "it": "risolto un bug nella configurazione di IOBroker «JsonConfig.json: non esiste»",
-        "es": "se corrigió un error en la configuración de IOBroker que provocaba el error «JSONConfig.json: No existe»",
-        "pl": "naprawiono błąd w konfiguracji ioBroker, który powodował komunikat o błędzie „JSONConfig.json: Nie istnieje”",
-        "uk": "виправлена помилка в конфігурації IObroker, яка викликала повідомлення про помилку «JsonConfig.json: Не існує»",
-        "zh-cn": "修复了 iobroker 配置中导致错误消息 “jsonConfig.json：不存在” 的错误"
+      "1.7.2": {
+        "en": "fixed bug in ioBroker config that caused error message \"jsonConfig.json: Not exists\"\nfixed jsonConfig style properties and updated translations\nupdated dependencies (@iobroker/adapter-core 3.4.3, @iobroker/testing 6.3.3)\nswitched npm publishing to trusted publishing",
+        "de": "Bug in ioBroker config mit Fehlermeldung „JsonConfig.json: Not exists“ behoben\nJSONConfig-Stilmerkmale behoben und Übersetzungen aktualisiert\nneue Abhängigkeiten (@iobroker /adapter-core 3.4.3, @iobroker /testing 6.3.3)\nhat NPM auf Trusted Publishing umgestellt",
+        "ru": "исправлена ошибка в конфигурации IOBroker, которая вызывала сообщение об ошибке «JsonConfig.json: не существует»\nисправлены свойства стиля JSONConfig и обновлены переводы\nобновленные зависимости (@iobroker /adapter-core 3.4.3, @iobroker /тестирование 6.3.3)\nпереключил публикацию npm на надежную публикацию",
+        "pt": "bug corrigido no IOBroker que causava o erro “jsonConfig.json: Não existe”\npropriedades fixas do JSONConfig e traduções atualizadas\nnovas dependências (@iobroker /adapter-core 3.4.3, @iobroker /testing 6.3.3)\nmudou a publicação npm para confiável",
+        "nl": "bug opgelost in de IOBroker-configuratie die de foutmelding „JSONConfig.json: Niet bestaat” veroorzaakte\nvaste eigenschappen in JSONConfig-stijl en bijgewerkte vertalingen\nbijgewerkte afhankelijkheden (@iobroker /adapter-core 3.4.3, @iobroker /testing 6.3.3)\nnpm publishing is overgeschakeld naar trusted publishing",
+        "fr": "correction d'un bug dans la configuration d'IOBroker qui provoquait « JSONConfig.json : Not exists »\npropriétés de style JSONConfig fixes et traductions mises à jour\ndépendances mises à jour (@iobroker /adapter-core 3.4.3, @iobroker /testing 6.3.3)\nest passée de NPM Publishing à Trusted Publishing",
+        "it": "risolto un bug nella configurazione di IOBroker «JsonConfig.json: non esiste»\nproprietà fisse in stile JSONConfig e traduzioni aggiornate\ndipendenze aggiornate (@iobroker /adapter-core 3.4.3, @iobroker /testing 6.3.3)\nha passato npm publishing a trusted publishing",
+        "es": "se corrigió un error en la configuración de IOBroker que provocaba el error «JSONConfig.json: No existe»\npropiedades fijas de estilo JsonConfig y traducciones actualizadas\ndependencias actualizadas (@iobroker /adapter-core 3.4.3, @iobroker /testing 6.3.3)\ncambió npm Publishing a Trusted Publishing",
+        "pl": "naprawiono błąd w konfiguracji ioBroker, który powodował komunikat o błędzie „JSONConfig.json: Nie istnieje”\npoprawiono właściwości stylu JSONConfig i zaktualizowane tłumaczenia\nzaktualizowane zależności (@iobroker /adapter-core 3.4.3, @iobroker /testing 6.3.3)\nprzełączono publikowanie npm na publikowanie zaufane",
+        "uk": "виправлена помилка в конфігурації IObroker, яка викликала повідомлення про помилку «JsonConfig.json: Не існує»\nвиправлені властивості стилю JSONConfig і оновлені переклади\nоновлені залежності (@iobroker /адаптер-ядро 3.4.3, @iobroker /тестування 6.3.3)\nпереключив публікацію npm на довірену публікацію",
+        "zh-cn": "修复了 iobroker 配置中导致错误消息 “jsonConfig.json：不存在” 的错误\n修复了 JsonConfig 样式属性和更新了翻译\n更新的依赖关系 (@iobroker /adapter-core 3.4.3、@iobroker /testing 6.3.3)\n将 npm 发布切换到可信发布"
       },
       "1.7.0": {
         "en": "Support for wiegand RFID readers",
@@ -82,19 +82,6 @@
         "fr": "prise en charge du nouveau module relais 4 canaux et du module obturateur 2 canaux",
         "it": "supporto per il nuovo modulo relè a 4 canali e modulo per l'otturatore a 2 canali",
         "es": "soporte para nuevo módulo de relé de 4 canales y mdulo de cierre de 2 canales",
-        "pl": "obsługa nowego 4-kanałowego modułu przekaźnika i 2-kanałowego modułu migawki",
-        "uk": "підтримка нового модуля реле 4 каналу та модуля 2 каналу",
-        "zh-cn": "支持新的4个频道中继模块 e 和2个频道百叶窗模块"
-      },
-      "1.6.10": {
-        "en": "support for new 4 channel relay module and 2 channel shutter module",
-        "de": "unterstützung für neues 4 kanalrelaismodul und 2 kanal shuttermodul",
-        "ru": "поддержка нового 4-канального ретрансляционного модуля и 2-канального затворного модуля",
-        "pt": "suporte para novo módulo de relé de 4 canais e módulo de obturador de 2 canais",
-        "nl": "ondersteuning für neue 4 kanaal relais module en 2 kanaal sluiter module",
-        "fr": "prise en charge du nouveau module relais 4 canaux et du module obturateur 2 canaux",
-        "it": "supporto per il nuovo modulo relè a 4 canali e modulo per l'otturatore a 2 canali",
-        "es": "soporte para nuevo módulo de relé de 4 canales y módulo de cierre de 2 canales",
         "pl": "obsługa nowego 4-kanałowego modułu przekaźnika i 2-kanałowego modułu migawki",
         "uk": "підтримка нового модуля реле 4 каналу та модуля 2 каналу",
         "zh-cn": "支持新的4个频道中继模块 e 和2个频道百叶窗模块"
