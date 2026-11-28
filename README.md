@@ -18,8 +18,7 @@ The HausBus.de adapter is ready to use without further configurations. It is aut
 <br>
 
 ## Changelog
-
-### **WORK IN PROGRESS** 
+### 1.7.1 (2026-11-28) 
 * fixed bug in ioBroker config that caused error message "jsonConfig.json: Not exists"
 
 ### 1.7.0 (2026-08-03)
@@ -33,9 +32,6 @@ The HausBus.de adapter is ready to use without further configurations. It is aut
 
 ### 1.5.2 (2025-12-23)
 * support for WLAN socket
-
-### 1.4.11 (2024-10-01)
-* removed js-controller as dependency
 
 ## License
 MIT License
